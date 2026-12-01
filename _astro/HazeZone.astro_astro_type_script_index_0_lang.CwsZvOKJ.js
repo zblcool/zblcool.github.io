@@ -1,0 +1,1 @@
+import{mountHaze as a}from"./haze.BjrQqEwB.js";const o=e=>{const t=e.querySelector("[data-haze-canvas]");t&&a(t,e).then(n=>n&&e.classList.add("is-live"))},r=new IntersectionObserver(e=>{for(const t of e)t.isIntersecting&&(r.unobserve(t.target),o(t.target))},{rootMargin:"100% 0px"});document.querySelectorAll("[data-haze]").forEach(e=>r.observe(e));
